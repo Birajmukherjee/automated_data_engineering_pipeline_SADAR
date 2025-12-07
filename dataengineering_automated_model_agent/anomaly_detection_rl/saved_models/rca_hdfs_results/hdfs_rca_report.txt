@@ -1,0 +1,60 @@
+
+================================================================================
+ROOT CAUSE ANALYSIS REPORT - HDFS DATASET
+================================================================================
+
+Dataset: HDFS_v1 (LogHub benchmark)
+Samples analyzed: 115,012
+Anomaly rate: 2.91%
+Features analyzed: 29 event types
+
+--------------------------------------------------------------------------------
+TOP 5 ROOT CAUSES
+--------------------------------------------------------------------------------
+
+1. E9
+   - Effect Size: 1.0710
+   - Direction: decrease during anomaly
+   - Normal mean: 3.0000
+   - Anomaly mean: 1.9077
+
+2. E11
+   - Effect Size: 1.0604
+   - Direction: decrease during anomaly
+   - Normal mean: 3.0000
+   - Anomaly mean: 1.9152
+
+3. E20
+   - Effect Size: 0.9276
+   - Direction: increase during anomaly
+   - Normal mean: 0.0003
+   - Anomaly mean: 0.3222
+
+4. E7
+   - Effect Size: 0.6616
+   - Direction: increase during anomaly
+   - Normal mean: 0.0000
+   - Anomaly mean: 0.1929
+
+5. E18
+   - Effect Size: 0.6402
+   - Direction: increase during anomaly
+   - Normal mean: 0.0043
+   - Anomaly mean: 0.2625
+
+--------------------------------------------------------------------------------
+CAUSAL RELATIONSHIPS
+--------------------------------------------------------------------------------
+
+================================================================================
+INTERPRETATION
+================================================================================
+The analysis identifies which HDFS event types are most strongly associated
+with anomalous blocks. Events with high effect sizes indicate that their
+occurrence frequency significantly differs between normal and anomalous blocks.
+
+This helps operators understand:
+1. Which events are early warning signs of problems
+2. The causal chain leading to failures
+3. Where to focus remediation efforts
+================================================================================

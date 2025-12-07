@@ -1,0 +1,114 @@
+# ===========================================
+# SADAR Project - .gitignore
+# ===========================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+~$*
+*.tmp
+*.temp
+*.bak
+
+# Logs
+*.log
+*.pid
+logs/
+
+# ===========================================
+# Large Dataset Files - EXCLUDE ALL
+# ===========================================
+
+# Raw log files (very large)
+anomaly_detection_rl/Dataset/Android_v1/
+anomaly_detection_rl/Dataset/Android_v2/
+anomaly_detection_rl/Dataset/BGL/BGL.log
+anomaly_detection_rl/Dataset/Hadoop/
+anomaly_detection_rl/Dataset/Hadoop 2/
+anomaly_detection_rl/Dataset/HDFS_v1/HDFS.log
+anomaly_detection_rl/Dataset/HDFS_v2/
+anomaly_detection_rl/Dataset/HDFS_v3_TraceBench/
+anomaly_detection_rl/Dataset/HPC/
+anomaly_detection_rl/Dataset/OpenStack/
+anomaly_detection_rl/Dataset/metric_detection/
+anomaly_detection_rl/Dataset/combined/
+anomaly_detection_rl/Dataset/*.log
+anomaly_detection_rl/Dataset/*.zip
+
+# Preprocessed data files (LARGE - 238MB+)
+anomaly_detection_rl/Dataset/HDFS_v1/preprocessed/*.csv
+anomaly_detection_rl/Dataset/HDFS_v1/preprocessed/*.npz
+anomaly_detection_rl/Dataset/BGL/preprocessed/
+
+# Keep only README and template files for reference
+!anomaly_detection_rl/Dataset/*/README.md
+!anomaly_detection_rl/Dataset/HDFS_v1/preprocessed/HDFS.log_templates.csv
+
+# Archive folder (old documentation)
+anomaly_detection_rl/archive/
+
+# PowerPoint and temp files
+*.pptx
+~$*
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Coverage
+.coverage
+htmlcov/
+
+# Pytest
+.pytest_cache/
+
+# MyPy
+.mypy_cache/
+
+# ===========================================
+# KEEP: Source code, docs, saved_models, examples
+# ===========================================

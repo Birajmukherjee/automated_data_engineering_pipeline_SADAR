@@ -1,0 +1,58 @@
+FINAL METRICS REPORT
+Generated: 2025-12-04 20:24:52.649029
+============================================================
+
+
+HDFS DATASET
+----------------------------------------
+
+Logistic_Regression:
+  Parameters: 31
+  Precision: 0.9970
+  Recall: 1.0000
+  F1 Score: 0.9985
+  AUROC: 0.9995
+  Confusion Matrix: TN=6622, FP=10, FN=0, TP=3368
+
+Medium_NN:
+  Parameters: 12,673
+  Precision: 0.9997
+  Recall: 0.9997
+  F1 Score: 0.9997
+  AUROC: 0.9997
+  Confusion Matrix: TN=6631, FP=1, FN=1, TP=3367
+
+Large_NN:
+  Parameters: 50,049
+  Precision: 0.9997
+  Recall: 0.9997
+  F1 Score: 0.9997
+  AUROC: 1.0000
+  Confusion Matrix: TN=6631, FP=1, FN=1, TP=3367
+
+BGL DATASET
+----------------------------------------
+
+Logistic_Regression:
+  Parameters: 6
+  Precision: 0.3006
+  Recall: 0.9732
+  F1 Score: 0.4593
+  AUROC: 0.9865
+  Confusion Matrix: TN=18296, FP=1182, FN=14, TP=508
+
+Medium_NN:
+  Parameters: 9,473
+  Precision: 0.9981
+  Recall: 1.0000
+  F1 Score: 0.9990
+  AUROC: 1.0000
+  Confusion Matrix: TN=19477, FP=1, FN=0, TP=522
+
+Large_NN:
+  Parameters: 43,649
+  Precision: 1.0000
+  Recall: 1.0000
+  F1 Score: 1.0000
+  AUROC: 1.0000
+  Confusion Matrix: TN=19478, FP=0, FN=0, TP=522
