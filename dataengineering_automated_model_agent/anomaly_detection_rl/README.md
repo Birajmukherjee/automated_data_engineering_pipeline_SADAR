@@ -9,7 +9,7 @@
 
 **Author**: Biraj Mukherjee  
 **Institution**: [LJMU]  
-**Thesis**: Master of Science in Data Engineering  
+**Thesis**: Master of Science in Data science and AIML  
 **Date**: November 2025
 
 ---
